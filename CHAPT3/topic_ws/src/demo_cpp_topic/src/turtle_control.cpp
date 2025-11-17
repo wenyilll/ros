@@ -3,7 +3,7 @@
 #include <chrono>
 #include "turtlesim/msg/pose.hpp"
 
-using namespace std::chrono_literals; //使用命名空间，方便使用时间单位
+using namespace std::chrono_literals; //使用命名空间，方便使用时间单位hh1
 
 
 class TurtleControlNode : public rclcpp::Node  //继承rclcpp::Node类
@@ -15,7 +15,7 @@ private:
     double target_x_{1.0};
     double target_y_{1.0};
     double k_{1.0}; //比例增益
-    double max_speed_{3.0}; //最大速度
+    double max_speed_{3.0}; //最大速度h
     
 
 public:
