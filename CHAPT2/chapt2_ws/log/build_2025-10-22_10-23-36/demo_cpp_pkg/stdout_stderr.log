@@ -1,0 +1,723 @@
+[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+[0m
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg
+[  7%] [32mBuilding CXX object CMakeFiles/learn_thread_node.dir/src/learn_thread.cpp.o[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/learn_shared_ptr_node.dir/src/learn_shared_ptr.cpp.o[0m
+[ 21%] [32mBuilding CXX object CMakeFiles/learn_auto_node.dir/src/learn_auto.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/learn_lambda_node.dir/src/learn_lambda.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/learn_functional_node.dir/src/learn_functional.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/cpp_node.dir/src/cpp_node.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/person_node.dir/src/person_node.cpp.o[0m
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_auto.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_auto.cpp:3:14:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargc[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+    3 | int main([01;35m[Kint argc[m[K, char *argv[])
+      |          [01;35m[K~~~~^~~~[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_auto.cpp:3:26:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargv[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+    3 | int main(int argc, [01;35m[Kchar *argv[][m[K)
+      |                    [01;35m[K~~~~~~^~~~~~[m[K
+[ 57%] [1m[32mLinking CXX executable learn_auto_node[0m
+[ 64%] [1m[32mLinking CXX executable learn_lambda_node[0m
+[ 64%] [0mBuilt target learn_auto_node[0m
+[ 64%] [0mBuilt target learn_lambda_node[0m
+[ 71%] [1m[32mLinking CXX executable learn_functional_node[0m
+[ 78%] [1m[32mLinking CXX executable learn_shared_ptr_node[0m
+[ 78%] [0mBuilt target learn_functional_node[0m
+[ 78%] [0mBuilt target learn_shared_ptr_node[0m
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:[m[K In member function ‘[01m[Kvoid Download::download(const string&, const string&, const std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>&)[m[K’:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:62:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator<<[m[K’ (operand types are ‘[01m[Kstd::basic_ostream<char>[m[K’ and ‘[01m[K<unresolved overloaded function type>[m[K’)
+   15 |             [01;31m[Kstd::cout<<"线程:"<<std::this_thread::get_id() << std::end[m[K;
+      |             [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/ostream:108:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(std::basic_ostream<_CharT, _Traits>::__ostream_type& (*)(std::basic_ostream<_CharT, _Traits>::__ostream_type&)) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K’
+  108 |       [01;36m[Koperator[m[K<<(__ostream_type& (*__pf)(__ostream_type&))
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:108:36:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Kstd::basic_ostream<char>::__ostream_type& (*)(std::basic_ostream<char>::__ostream_type&)[m[K’ {aka ‘[01m[Kstd::basic_ostream<char>& (*)(std::basic_ostream<char>&)[m[K’}
+  108 |       operator<<([01;36m[K__ostream_type& (*__pf)(__ostream_type&)[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:117:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(std::basic_ostream<_CharT, _Traits>::__ios_type& (*)(std::basic_ostream<_CharT, _Traits>::__ios_type&)) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>; std::basic_ostream<_CharT, _Traits>::__ios_type = std::basic_ios<char>][m[K’
+  117 |       [01;36m[Koperator[m[K<<(__ios_type& (*__pf)(__ios_type&))
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:117:32:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Kstd::basic_ostream<char>::__ios_type& (*)(std::basic_ostream<char>::__ios_type&)[m[K’ {aka ‘[01m[Kstd::basic_ios<char>& (*)(std::basic_ios<char>&)[m[K’}
+  117 |       operator<<([01;36m[K__ios_type& (*__pf)(__ios_type&)[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:127:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(std::ios_base& (*)(std::ios_base&)) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K’
+  127 |       [01;36m[Koperator[m[K<<(ios_base& (*__pf) (ios_base&))
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:127:30:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Kstd::ios_base& (*)(std::ios_base&)[m[K’
+  127 |       operator<<([01;36m[Kios_base& (*__pf) (ios_base&)[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:166:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(long int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K’
+  166 |       [01;36m[Koperator[m[K<<(long __n)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:166:23:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Klong int[m[K’
+  166 |       operator<<([01;36m[Klong __n[m[K)
+      |                  [01;36m[K~~~~~^~~[m[K
+[01m[K/usr/include/c++/10/ostream:170:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(long unsigned int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K’
+  170 |       [01;36m[Koperator[m[K<<(unsigned long __n)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:170:32:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Klong unsigned int[m[K’
+  170 |       operator<<([01;36m[Kunsigned long __n[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/10/ostream:174:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(bool) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K’
+  174 |       [01;36m[Koperator[m[K<<(bool __n)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:174:23:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Kbool[m[K’
+  174 |       operator<<([01;36m[Kbool __n[m[K)
+      |                  [01;36m[K~~~~~^~~[m[K
+In file included from [01m[K/usr/include/c++/10/ostream:784[m[K,
+                 from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/bits/ostream.tcc:91:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>& std::basic_ostream<_CharT, _Traits>::operator<<(short int) [with _CharT = char; _Traits = std::char_traits<char>][m[K’
+   91 |     [01;36m[Kbasic_ostream<_CharT, _Traits>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/ostream.tcc:92:22:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Kshort int[m[K’
+   92 |     operator<<([01;36m[Kshort __n[m[K)
+      |                [01;36m[K~~~~~~^~~[m[K
+In file included from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/ostream:181:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(short unsigned int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K’
+  181 |       [01;36m[Koperator[m[K<<(unsigned short __n)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:181:33:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Kshort unsigned int[m[K’
+  181 |       operator<<([01;36m[Kunsigned short __n[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~~~~^~~[m[K
+In file included from [01m[K/usr/include/c++/10/ostream:784[m[K,
+                 from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/bits/ostream.tcc:105:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>& std::basic_ostream<_CharT, _Traits>::operator<<(int) [with _CharT = char; _Traits = std::char_traits<char>][m[K’
+  105 |     [01;36m[Kbasic_ostream<_CharT, _Traits>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/ostream.tcc:106:20:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Kint[m[K’
+  106 |     operator<<([01;36m[Kint __n[m[K)
+      |                [01;36m[K~~~~^~~[m[K
+In file included from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/ostream:192:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(unsigned int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K’
+  192 |       [01;36m[Koperator[m[K<<(unsigned int __n)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:192:31:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Kunsigned int[m[K’
+  192 |       operator<<([01;36m[Kunsigned int __n[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/10/ostream:201:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(long long int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K’
+  201 |       [01;36m[Koperator[m[K<<(long long __n)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:201:28:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Klong long int[m[K’
+  201 |       operator<<([01;36m[Klong long __n[m[K)
+      |                  [01;36m[K~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/10/ostream:205:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(long long unsigned int) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K’
+  205 |       [01;36m[Koperator[m[K<<(unsigned long long __n)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:205:37:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Klong long unsigned int[m[K’
+  205 |       operator<<([01;36m[Kunsigned long long __n[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/10/ostream:220:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(double) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K’
+  220 |       [01;36m[Koperator[m[K<<(double __f)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:220:25:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Kdouble[m[K’
+  220 |       operator<<([01;36m[Kdouble __f[m[K)
+      |                  [01;36m[K~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/10/ostream:224:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(float) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K’
+  224 |       [01;36m[Koperator[m[K<<(float __f)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:224:24:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Kfloat[m[K’
+  224 |       operator<<([01;36m[Kfloat __f[m[K)
+      |                  [01;36m[K~~~~~~^~~[m[K
+[01m[K/usr/include/c++/10/ostream:232:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(long double) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K’
+  232 |       [01;36m[Koperator[m[K<<(long double __f)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:232:30:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Klong double[m[K’
+  232 |       operator<<([01;36m[Klong double __f[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/10/ostream:245:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>::__ostream_type& std::basic_ostream<_CharT, _Traits>::operator<<(const void*) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__ostream_type = std::basic_ostream<char>][m[K’
+  245 |       [01;36m[Koperator[m[K<<(const void* __p)
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:245:30:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Kconst void*[m[K’
+  245 |       operator<<([01;36m[Kconst void* __p[m[K)
+      |                  [01;36m[K~~~~~~~~~~~~^~~[m[K
+In file included from [01m[K/usr/include/c++/10/ostream:784[m[K,
+                 from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/bits/ostream.tcc:119:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>& std::basic_ostream<_CharT, _Traits>::operator<<(std::basic_ostream<_CharT, _Traits>::__streambuf_type*) [with _CharT = char; _Traits = std::char_traits<char>; std::basic_ostream<_CharT, _Traits>::__streambuf_type = std::basic_streambuf<char>][m[K’
+  119 |     [01;36m[Kbasic_ostream<_CharT, _Traits>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/ostream.tcc:120:34:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Kstd::basic_ostream<char>::__streambuf_type*[m[K’ {aka ‘[01m[Kstd::basic_streambuf<char>*[m[K’}
+  120 |     operator<<([01;36m[K__streambuf_type* __sbin[m[K)
+      |                [01;36m[K~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+In file included from [01m[K/usr/include/c++/10/regex:62[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:220[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/regex.h:1647:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Ch_type, class _Ch_traits, class _Bi_iter> std::basic_ostream<_CharT, _Traits>& std::__cxx11::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::__cxx11::sub_match<_Bi_iter>&)[m[K’
+ 1647 |     [01;36m[Koperator[m[K<<(basic_ostream<_Ch_type, _Ch_traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/regex.h:1647:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_Bi_iter[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/string:55[m[K,
+                 from [01m[K/usr/include/c++/10/bits/locale_classes.h:40[m[K,
+                 from [01m[K/usr/include/c++/10/bits/ios_base.h:41[m[K,
+                 from [01m[K/usr/include/c++/10/ios:42[m[K,
+                 from [01m[K/usr/include/c++/10/ostream:38[m[K,
+                 from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/bits/basic_string.h:6480:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _CharT, class _Traits, class _Alloc> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::__cxx11::basic_string<_CharT, _Traits, _Alloc>&)[m[K’
+ 6480 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/basic_string.h:6480:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_Alloc[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/bits/ios_base.h:46[m[K,
+                 from [01m[K/usr/include/c++/10/ios:42[m[K,
+                 from [01m[K/usr/include/c++/10/ostream:38[m[K,
+                 from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/system_error:262:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::error_code&)[m[K’
+  262 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, const error_code& __e)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/system_error:262:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kstd::end[m[K’ (type ‘[01m[K<unresolved overloaded function type>[m[K’) to type ‘[01m[Kconst std::error_code&[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/ostream:506:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, _CharT) [with _CharT = char; _Traits = std::char_traits<char>][m[K’
+  506 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, _CharT __c)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:506:62:[m[K [01;36m[Knote: [m[K  no known conversion for argument 2 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Kchar[m[K’
+  506 |     operator<<(basic_ostream<_CharT, _Traits>& __out, [01;36m[K_CharT __c[m[K)
+      |                                                       [01;36m[K~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/10/ostream:511:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, char)[m[K’
+  511 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, char __c)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:511:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kstd::end[m[K’ (type ‘[01m[K<unresolved overloaded function type>[m[K’) to type ‘[01m[Kchar[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/ostream:517:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, char)[m[K’
+  517 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, char __c)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:517:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kstd::end[m[K’ (type ‘[01m[K<unresolved overloaded function type>[m[K’) to type ‘[01m[Kchar[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/ostream:523:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, signed char)[m[K’
+  523 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, signed char __c)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:523:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kstd::end[m[K’ (type ‘[01m[K<unresolved overloaded function type>[m[K’) to type ‘[01m[Ksigned char[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/ostream:528:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, unsigned char)[m[K’
+  528 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, unsigned char __c)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:528:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kstd::end[m[K’ (type ‘[01m[K<unresolved overloaded function type>[m[K’) to type ‘[01m[Kunsigned char[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/ostream:589:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const _CharT*) [with _CharT = char; _Traits = std::char_traits<char>][m[K’
+  589 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, const _CharT* __s)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:589:69:[m[K [01;36m[Knote: [m[K  no known conversion for argument 2 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Kconst char*[m[K’
+  589 |     operator<<(basic_ostream<_CharT, _Traits>& __out, [01;36m[Kconst _CharT* __s[m[K)
+      |                                                       [01;36m[K~~~~~~~~~~~~~~^~~[m[K
+In file included from [01m[K/usr/include/c++/10/ostream:784[m[K,
+                 from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/bits/ostream.tcc:321:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const char*)[m[K’
+  321 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, const char* __s)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/ostream.tcc:321:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kstd::end[m[K’ (type ‘[01m[K<unresolved overloaded function type>[m[K’) to type ‘[01m[Kconst char*[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/ostream:606:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, const char*)[m[K’
+  606 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, const char* __s)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:606:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kstd::end[m[K’ (type ‘[01m[K<unresolved overloaded function type>[m[K’) to type ‘[01m[Kconst char*[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/ostream:619:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, const signed char*)[m[K’
+  619 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, const signed char* __s)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:619:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kstd::end[m[K’ (type ‘[01m[K<unresolved overloaded function type>[m[K’) to type ‘[01m[Kconst signed char*[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/ostream:624:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Traits> std::basic_ostream<char, _Traits>& std::operator<<(std::basic_ostream<char, _Traits>&, const unsigned char*)[m[K’
+  624 |     [01;36m[Koperator[m[K<<(basic_ostream<char, _Traits>& __out, const unsigned char* __s)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:624:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kstd::end[m[K’ (type ‘[01m[K<unresolved overloaded function type>[m[K’) to type ‘[01m[Kconst unsigned char*[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/iostream:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:1[m[K:
+[01m[K/usr/include/c++/10/ostream:773:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Ostream, class _Tp> typename std::enable_if<std::__and_<std::__not_<std::is_lvalue_reference<_Tp> >, std::__is_convertible_to_basic_ostream<_Ostream>, std::__is_insertable<typename std::__is_convertible_to_basic_ostream<_Tp>::__ostream_type, const _Tp&, void> >::value, typename std::__is_convertible_to_basic_ostream<_Tp>::__ostream_type>::type std::operator<<(_Ostream&&, const _Tp&)[m[K’
+  773 |     [01;36m[Koperator[m[K<<(_Ostream&& __os, const _Tp& __x)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/ostream:773:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_Tp[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/memory:84[m[K,
+                 from [01m[K/usr/include/c++/10/thread:44[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:2[m[K:
+[01m[K/usr/include/c++/10/bits/shared_ptr.h:69:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Ch, class _Tr, class _Tp, __gnu_cxx::_Lock_policy _Lp> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::__shared_ptr<_Tp, _Lp>&)[m[K’
+   69 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_Ch, _Tr>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/shared_ptr.h:69:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_Tp[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:2[m[K:
+[01m[K/usr/include/c++/10/thread:348:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::thread::id)[m[K’
+  348 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __out, thread::id __id)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/thread:348:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kstd::end[m[K’ (type ‘[01m[K<unresolved overloaded function type>[m[K’) to type ‘[01m[Kstd::thread::id[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:213[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/iomanip:79:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Resetiosflags)[m[K’
+   79 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Resetiosflags __f)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/iomanip:79:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kstd::end[m[K’ (type ‘[01m[K<unresolved overloaded function type>[m[K’) to type ‘[01m[Kstd::_Resetiosflags[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:213[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/iomanip:109:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Setiosflags)[m[K’
+  109 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setiosflags __f)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/iomanip:109:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kstd::end[m[K’ (type ‘[01m[K<unresolved overloaded function type>[m[K’) to type ‘[01m[Kstd::_Setiosflags[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:213[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/iomanip:143:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Setbase)[m[K’
+  143 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setbase __f)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/iomanip:143:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kstd::end[m[K’ (type ‘[01m[K<unresolved overloaded function type>[m[K’) to type ‘[01m[Kstd::_Setbase[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:213[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/iomanip:178:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Setfill<_CharT>) [with _CharT = char; _Traits = std::char_traits<char>][m[K’
+  178 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setfill<_CharT> __f)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/iomanip:178:71:[m[K [01;36m[Knote: [m[K  no known conversion for argument 2 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Kstd::_Setfill<char>[m[K’
+  178 |     operator<<(basic_ostream<_CharT, _Traits>& __os, [01;36m[K_Setfill<_CharT> __f[m[K)
+      |                                                      [01;36m[K~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/usr/include/c++/10/iomanip:208:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Setprecision)[m[K’
+  208 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setprecision __f)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/iomanip:208:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kstd::end[m[K’ (type ‘[01m[K<unresolved overloaded function type>[m[K’) to type ‘[01m[Kstd::_Setprecision[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:213[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/iomanip:238:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Setw)[m[K’
+  238 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Setw __f)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/iomanip:238:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kstd::end[m[K’ (type ‘[01m[K<unresolved overloaded function type>[m[K’) to type ‘[01m[Kstd::_Setw[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:213[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/iomanip:311:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _CharT, class _Traits, class _MoneyT> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Put_money<_MoneyT>)[m[K’
+  311 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Put_money<_MoneyT> __f)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/iomanip:311:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_MoneyT[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:213[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/iomanip:363:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstd::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, std::_Put_time<_CharT>) [with _CharT = char; _Traits = std::char_traits<char>][m[K’
+  363 |     [01;36m[Koperator[m[K<<(basic_ostream<_CharT, _Traits>& __os, _Put_time<_CharT> __f)
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/iomanip:363:72:[m[K [01;36m[Knote: [m[K  no known conversion for argument 2 from ‘[01m[K<unresolved overloaded function type>[m[K’ to ‘[01m[Kstd::_Put_time<char>[m[K’
+  363 |     operator<<(basic_ostream<_CharT, _Traits>& __os, [01;36m[K_Put_time<_CharT> __f[m[K)
+      |                                                      [01;36m[K~~~~~~~~~~~~~~~~~~^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:49[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.h:1309:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _RandomNumberEngine, long unsigned int __w, class _UIntType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::independent_bits_engine<_RandomNumberEngine, __w, _UIntType>&)[m[K’
+ 1309 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.h:1309:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_RandomNumberEngine[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:867:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _IntType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::uniform_int_distribution<_IntType>&)[m[K’
+  867 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:867:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_IntType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:925:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _RealType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::uniform_real_distribution<_IntType>&)[m[K’
+  925 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:925:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_RealType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:2110:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _RealType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::cauchy_distribution<_RealType>&)[m[K’
+ 2110 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:2110:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_RealType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:986:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::bernoulli_distribution&)[m[K’
+  986 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:986:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[Kstd::end[m[K’ (type ‘[01m[K<unresolved overloaded function type>[m[K’) to type ‘[01m[Kconst std::bernoulli_distribution&[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:1067:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _IntType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::geometric_distribution<_IntType>&)[m[K’
+ 1067 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:1067:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_IntType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:1719:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _RealType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::exponential_distribution<_RealType>&)[m[K’
+ 1719 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:1719:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_RealType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:2504:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _RealType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::weibull_distribution<_RealType>&)[m[K’
+ 2504 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:2504:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_RealType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:2578:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _RealType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::extreme_value_distribution<_RealType>&)[m[K’
+ 2578 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:2578:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_RealType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:154:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _UIntType, _UIntType __a, _UIntType __c, _UIntType __m, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::linear_congruential_engine<_UIntType, __a, __c, __m>&)[m[K’
+  154 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:154:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_UIntType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:474:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _UIntType1, long unsigned int __w1, long unsigned int __n1, long unsigned int __m1, long unsigned int __r1, _UIntType1 __a1, long unsigned int __u1, _UIntType1 __d1, long unsigned int __s1, _UIntType1 __b1, long unsigned int __t1, _UIntType1 __c1, long unsigned int __l1, _UIntType1 __f1, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::mersenne_twister_engine<_UIntType, __w, __n, __m, __r, __a, __u, __d, __s, __b, __t, __c, __l, __f>&)[m[K’
+  474 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:474:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_UIntType1[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:628:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _UIntType, long unsigned int __w, long unsigned int __s, long unsigned int __r, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::subtract_with_carry_engine<_UIntType, __w, __s, __r>&)[m[K’
+  628 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:628:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_UIntType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:696:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _RandomNumberEngine, long unsigned int __p, long unsigned int __r, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::discard_block_engine<_RandomNumberEngine, __p, __r>&)[m[K’
+  696 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:696:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_RandomNumberEngine[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:823:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _RandomNumberEngine, long unsigned int __k, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::shuffle_order_engine<_RandomNumberEngine, __k>&)[m[K’
+  823 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:823:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_RandomNumberEngine[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:1181:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _IntType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::negative_binomial_distribution<_IntType>&)[m[K’
+ 1181 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:1181:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_IntType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:1391:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _IntType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::poisson_distribution<_IntType>&)[m[K’
+ 1391 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:1391:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_IntType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:1657:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _IntType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::binomial_distribution<_IntType>&)[m[K’
+ 1657 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:1657:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_IntType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:1885:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _RealType1, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::normal_distribution<_RealType>&)[m[K’
+ 1885 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:1885:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_RealType1[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:1952:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _RealType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::lognormal_distribution<_RealType>&)[m[K’
+ 1952 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:1952:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_RealType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:2024:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _RealType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::chi_squared_distribution<_RealType>&)[m[K’
+ 2024 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:2024:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_RealType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:2185:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _RealType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::fisher_f_distribution<_RealType>&)[m[K’
+ 2185 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:2185:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_RealType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:2259:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _RealType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::student_t_distribution<_RealType>&)[m[K’
+ 2259 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:2259:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_RealType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:2428:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _RealType1, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::gamma_distribution<_RealType>&)[m[K’
+ 2428 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:2428:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_RealType1[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:2714:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _IntType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::discrete_distribution<_IntType>&)[m[K’
+ 2714 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:2714:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_IntType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:2936:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _RealType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::piecewise_constant_distribution<_RealType>&)[m[K’
+ 2936 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:2936:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_RealType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/random:51[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:219[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bits/random.tcc:3142:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _RealType, class _CharT, class _Traits> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::piecewise_linear_distribution<_RealType>&)[m[K’
+ 3142 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/random.tcc:3142:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_RealType[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+In file included from [01m[K/usr/include/c++/10/regex:39[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/httplib.h:220[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:5[m[K:
+[01m[K/usr/include/c++/10/bitset:1540:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _CharT, class _Traits, long unsigned int _Nb> std::basic_ostream<_CharT, _Traits>& std::operator<<(std::basic_ostream<_CharT, _Traits>&, const std::bitset<_Nb>&)[m[K’
+ 1540 |     [01;36m[Koperator[m[K<<(std::basic_ostream<_CharT, _Traits>& __os,
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bitset:1540:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:15:70:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_Nb[m[K’
+   15 |             std::cout<<"线程:"<<std::this_thread::get_id() << std::[01;36m[Kend[m[K;
+      |                                                                    [01;36m[K^~~[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:20:56:[m[K [01;31m[Kerror: [m[Kno match for call to ‘[01m[K(const std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>) (const string&, std::string&)[m[K’
+   20 |                 callback_word_count(path,response->body[01;31m[K)[m[K;
+      |                                                        [01;31m[K^[m[K
+In file included from [01m[K/usr/include/c++/10/functional:59[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:4[m[K:
+[01m[K/usr/include/c++/10/bits/std_function.h:617:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[K_Res std::function<_Res(_ArgTypes ...)>::operator()(_ArgTypes ...) const [with _Res = void; _ArgTypes = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, void (*)(const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&)}][m[K’
+  617 |     [01;36m[Kfunction<_Res(_ArgTypes...)>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/std_function.h:618:25:[m[K [01;36m[Knote: [m[K  no known conversion for argument 2 from ‘[01m[Kstd::string[m[K’ {aka ‘[01m[Kstd::__cxx11::basic_string<char>[m[K’} to ‘[01m[Kvoid (*)(const std::__cxx11::basic_string<char>&)[m[K’
+  618 |     operator()([01;36m[K_ArgTypes... __args[m[K) const
+      |                [01;36m[K~~~~~~~~~^~~~~~~~~~[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:[m[K In member function ‘[01m[Kvoid Download::start_download(const string&, const string&, const std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>&)[m[K’:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:27:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd::placeholder[m[K’ has not been declared
+   27 |             std::[01;31m[Kplaceholder[m[K::_2,std::placeholders::_3);
+      |                  [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:[m[K In function ‘[01m[Kint main()[m[K’:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:40:58:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kmain()::<lambda(const string&, const string&)>[m[K’ to ‘[01m[Kconst std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>&[m[K’
+   40 |     d.start_download("http://0.0.0.0:8000","/novel1.txt",[01;31m[Kword_count[m[K);
+      |                                                          [01;31m[K^~~~~~~~~~[m[K
+      |                                                          [01;31m[K|[m[K
+      |                                                          [01;31m[Kmain()::<lambda(const string&, const string&)>[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:24:37:[m[K [01;36m[Knote: [m[K  initializing argument 3 of ‘[01m[Kvoid Download::start_download(const string&, const string&, const std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>&)[m[K’
+   23 |         void start_download(const std::string &host,const std::string &path,[01;36m[Kconst std::function<void(const std::string&,[m[K
+      |                                                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+   24 | [01;36m[K        void(const std::string&))> &callback_word_count[m[K)
+      |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:41:58:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kmain()::<lambda(const string&, const string&)>[m[K’ to ‘[01m[Kconst std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>&[m[K’
+   41 |     d.start_download("http://0.0.0.0:8000","/novel2.txt",[01;31m[Kword_count[m[K);
+      |                                                          [01;31m[K^~~~~~~~~~[m[K
+      |                                                          [01;31m[K|[m[K
+      |                                                          [01;31m[Kmain()::<lambda(const string&, const string&)>[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:24:37:[m[K [01;36m[Knote: [m[K  initializing argument 3 of ‘[01m[Kvoid Download::start_download(const string&, const string&, const std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>&)[m[K’
+   23 |         void start_download(const std::string &host,const std::string &path,[01;36m[Kconst std::function<void(const std::string&,[m[K
+      |                                                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+   24 | [01;36m[K        void(const std::string&))> &callback_word_count[m[K)
+      |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:42:58:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kmain()::<lambda(const string&, const string&)>[m[K’ to ‘[01m[Kconst std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>&[m[K’
+   42 |     d.start_download("http://0.0.0.0:8000","/novel3.txt",[01;31m[Kword_count[m[K);
+      |                                                          [01;31m[K^~~~~~~~~~[m[K
+      |                                                          [01;31m[K|[m[K
+      |                                                          [01;31m[Kmain()::<lambda(const string&, const string&)>[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:24:37:[m[K [01;36m[Knote: [m[K  initializing argument 3 of ‘[01m[Kvoid Download::start_download(const string&, const string&, const std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>&)[m[K’
+   23 |         void start_download(const std::string &host,const std::string &path,[01;36m[Kconst std::function<void(const std::string&,[m[K
+      |                                                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+   24 | [01;36m[K        void(const std::string&))> &callback_word_count[m[K)
+      |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:44:68:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+   44 |     std::this_thread::sleep_for(std::chrono::milliseconds(1000*10))
+      |                                                                    [01;31m[K^[m[K
+      |                                                                    [32m[K;[m[K
+   45 | [32m[K}[m[K
+      | [32m[K~[m[K                                                                   
+gmake[2]: *** [CMakeFiles/learn_thread_node.dir/build.make:79：CMakeFiles/learn_thread_node.dir/src/learn_thread.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:363：CMakeFiles/learn_thread_node.dir/all] 错误 2
+gmake[1]: *** 正在等待未完成的任务....
+[ 85%] [1m[32mLinking CXX executable person_node[0m
+[ 92%] [1m[32mLinking CXX executable cpp_node[0m
+[ 92%] [0mBuilt target cpp_node[0m
+[ 92%] [0mBuilt target person_node[0m
+gmake: *** [Makefile:146：all] 错误 2

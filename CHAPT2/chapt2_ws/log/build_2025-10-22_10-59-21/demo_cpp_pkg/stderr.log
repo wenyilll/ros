@@ -1,0 +1,15 @@
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:[m[K In member function ‘[01m[Kvoid Download::download(const string&, const string&, const std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>&)[m[K’:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:21:53:[m[K [01;31m[Kerror: [m[Kno match for call to ‘[01m[K(const std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>) (const string&, std::string&)[m[K’
+   21 |              callback_word_count(path,response->body[01;31m[K)[m[K;
+      |                                                     [01;31m[K^[m[K
+In file included from [01m[K/usr/include/c++/10/functional:59[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:4[m[K:
+[01m[K/usr/include/c++/10/bits/std_function.h:617:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[K_Res std::function<_Res(_ArgTypes ...)>::operator()(_ArgTypes ...) const [with _Res = void; _ArgTypes = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, void (*)(const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&)}][m[K’
+  617 |     [01;36m[Kfunction<_Res(_ArgTypes...)>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/std_function.h:618:25:[m[K [01;36m[Knote: [m[K  no known conversion for argument 2 from ‘[01m[Kstd::string[m[K’ {aka ‘[01m[Kstd::__cxx11::basic_string<char>[m[K’} to ‘[01m[Kvoid (*)(const std::__cxx11::basic_string<char>&)[m[K’
+  618 |     operator()([01;36m[K_ArgTypes... __args[m[K) const
+      |                [01;36m[K~~~~~~~~~^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/learn_thread_node.dir/build.make:79：CMakeFiles/learn_thread_node.dir/src/learn_thread.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:363：CMakeFiles/learn_thread_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

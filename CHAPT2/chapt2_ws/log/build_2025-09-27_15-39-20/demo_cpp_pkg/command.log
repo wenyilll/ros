@@ -1,0 +1,2 @@
+Invoking command in '/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg': /usr/bin/cmake /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg -DCMAKE_INSTALL_PREFIX=/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg
+Invoked command in '/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg' returned '1': /usr/bin/cmake /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg -DCMAKE_INSTALL_PREFIX=/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg

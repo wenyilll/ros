@@ -1,0 +1,28 @@
+[ 33%] [0mBuilt target learn_auto_node[0m
+[ 33%] [0mBuilt target learn_lambda_node[0m
+[ 50%] [0mBuilt target learn_shared_ptr_node[0m
+[ 66%] [0mBuilt target learn_functional_node[0m
+[100%] [0mBuilt target cpp_node[0m
+[100%] [0mBuilt target person_node[0m
+-- Install configuration: ""
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/cpp_node
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/person_node
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/learn_auto_node
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/learn_shared_ptr_node
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/learn_lambda_node
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/learn_functional_node
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/ament_index/resource_index/package_run_dependencies/demo_cpp_pkg
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/ament_index/resource_index/parent_prefix_path/demo_cpp_pkg
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/ament_prefix_path.sh
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/ament_prefix_path.dsv
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/path.sh
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/path.dsv
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.bash
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.sh
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.zsh
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.dsv
+-- Installing: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/package.dsv
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/ament_index/resource_index/packages/demo_cpp_pkg
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/cmake/demo_cpp_pkgConfig.cmake
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/cmake/demo_cpp_pkgConfig-version.cmake
+-- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/package.xml

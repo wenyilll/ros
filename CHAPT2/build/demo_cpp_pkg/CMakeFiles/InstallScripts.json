@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/mnt/disk1/zz/ROS/CHAPT2/build/demo_cpp_pkg/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,42 @@
+[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+[0m
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_lambda.cpp:[m[K In function ‘[01m[Kint main()[m[K’:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_lambda.cpp:6:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kadd[m[K’ declared as array of ‘[01m[Kauto(int, int)[m[K’
+    6 |     auto [01;31m[Kadd[m[K [](int a, int b){return a+b;};
+      |          [01;31m[K^~~[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_lambda.cpp:6:31:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kreturn[m[K’
+    6 |     auto add [](int a, int b){[01;31m[Kreturn[m[K a+b;};
+      |                               [01;31m[K^~~~~~[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_lambda.cpp:6:31:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ before ‘[01m[Kreturn[m[K’
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_lambda.cpp:[m[K At global scope:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_lambda.cpp:6:43:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+    6 |     auto add [](int a, int b){return a+b;}[01;35m[K;[m[K
+      |                                           [01;35m[K^[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_lambda.cpp:7:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kadd[m[K’ was not declared in this scope
+    7 |     int sum = [01;31m[Kadd[m[K(3,5);
+      |               [01;31m[K^~~[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_lambda.cpp:8:23:[m[K [01;35m[Kwarning: [m[Kcapture of variable ‘[01m[Ksum[m[K’ with non-automatic storage duration
+    8 |     auto print_sum = [[01;35m[Ksum[m[K]() -> void
+      |                       [01;35m[K^~~[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_lambda.cpp:7:9:[m[K [01;36m[Knote: [m[K‘[01m[Kint sum[m[K’ declared here
+    7 |     int [01;36m[Ksum[m[K = add(3,5);
+      |         [01;36m[K^~~[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_lambda.cpp:13:16:[m[K [01;31m[Kerror: [m[Kexpected constructor, destructor, or type conversion before ‘[01m[K;[m[K’ token
+   13 |     print_sum()[01;31m[K;[m[K
+      |                [01;31m[K^[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_lambda.cpp:14:5:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kreturn[m[K’
+   14 |     [01;31m[Kreturn[m[K 0;
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_lambda.cpp:16:1:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+   16 | [01;31m[K}[m[K
+      | [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/learn_lambda_node.dir/build.make:79：CMakeFiles/learn_lambda_node.dir/src/learn_lambda.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:293：CMakeFiles/learn_lambda_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

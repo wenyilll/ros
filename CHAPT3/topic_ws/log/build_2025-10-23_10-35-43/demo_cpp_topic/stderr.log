@@ -1,0 +1,16 @@
+[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+[0m
+[01m[K/mnt/disk1/zz/ROS/CHAPT3/topic_ws/src/demo_cpp_topic/src/turtle_circle.cpp:[m[K In constructor ‘[01m[KTurtleCircleNode::TurtleCircleNode(const string&)[m[K’:
+[01m[K/mnt/disk1/zz/ROS/CHAPT3/topic_ws/src/demo_cpp_topic/src/turtle_circle.cpp:19:42:[m[K [01;31m[Kerror: [m[Kunable to find numeric literal operator ‘[01m[Koperator""ms[m[K’
+   19 |         timer_ = this->create_wall_timer([01;31m[K1000ms[m[K,std::bind(&TurtleCircleNode::timer_callback,this)); //创建定时器，每隔1秒调用一次回调
+      |                                          [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/turtle_circle_node.dir/build.make:79：CMakeFiles/turtle_circle_node.dir/src/turtle_circle.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:153：CMakeFiles/turtle_circle_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

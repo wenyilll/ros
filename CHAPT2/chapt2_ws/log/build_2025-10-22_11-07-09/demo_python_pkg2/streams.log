@@ -1,0 +1,33 @@
+[0.392s] Invoking command in '/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_python_pkg2': PYTHONPATH=/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_python_pkg2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_python_pkg2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_pkg2 build --build-base /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_python_pkg2/build install --record /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_python_pkg2/install.log --single-version-externally-managed install_data
+[0.467s] /usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:261: UserWarning: Unknown distribution option: 'tests_require'
+[0.467s]   warnings.warn(msg)
+[0.520s] running egg_info
+[0.529s] writing ../../build/demo_python_pkg2/demo_python_pkg2.egg-info/PKG-INFO
+[0.529s] writing dependency_links to ../../build/demo_python_pkg2/demo_python_pkg2.egg-info/dependency_links.txt
+[0.529s] writing entry points to ../../build/demo_python_pkg2/demo_python_pkg2.egg-info/entry_points.txt
+[0.529s] writing requirements to ../../build/demo_python_pkg2/demo_python_pkg2.egg-info/requires.txt
+[0.529s] writing top-level names to ../../build/demo_python_pkg2/demo_python_pkg2.egg-info/top_level.txt
+[0.601s] reading manifest file '../../build/demo_python_pkg2/demo_python_pkg2.egg-info/SOURCES.txt'
+[0.601s] writing manifest file '../../build/demo_python_pkg2/demo_python_pkg2.egg-info/SOURCES.txt'
+[0.602s] running build
+[0.602s] running build_py
+[0.602s] copying demo_python_pkg2/learn_thread.py -> /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_python_pkg2/build/lib/demo_python_pkg2
+[0.602s] copying demo_python_pkg2/python_node.py -> /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_python_pkg2/build/lib/demo_python_pkg2
+[0.602s] copying demo_python_pkg2/writer_node.py -> /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_python_pkg2/build/lib/demo_python_pkg2
+[0.602s] copying demo_python_pkg2/person_node.py -> /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_python_pkg2/build/lib/demo_python_pkg2
+[0.602s] copying demo_python_pkg2/__init__.py -> /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_python_pkg2/build/lib/demo_python_pkg2
+[0.602s] running install
+[0.604s] running install_lib
+[0.614s] running install_data
+[0.614s] copying resource/demo_python_pkg2 -> /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_python_pkg2/share/ament_index/resource_index/packages
+[0.614s] copying package.xml -> /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_python_pkg2/share/demo_python_pkg2
+[0.614s] running install_egg_info
+[0.623s] removing '/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_python_pkg2/lib/python3.10/site-packages/demo_python_pkg2-0.0.0-py3.10.egg-info' (and everything under it)
+[0.623s] Copying ../../build/demo_python_pkg2/demo_python_pkg2.egg-info to /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_python_pkg2/lib/python3.10/site-packages/demo_python_pkg2-0.0.0-py3.10.egg-info
+[0.624s] running install_scripts
+[0.645s] Installing learn_thread script to /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_python_pkg2/lib/demo_python_pkg2
+[0.645s] Installing person_node script to /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_python_pkg2/lib/demo_python_pkg2
+[0.645s] Installing python_node script to /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_python_pkg2/lib/demo_python_pkg2
+[0.645s] Installing writer_node script to /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_python_pkg2/lib/demo_python_pkg2
+[0.645s] writing list of installed files to '/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_python_pkg2/install.log'
+[0.657s] Invoked command in '/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_python_pkg2' returned '0': PYTHONPATH=/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_python_pkg2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_python_pkg2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_pkg2 build --build-base /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_python_pkg2/build install --record /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_python_pkg2/install.log --single-version-externally-managed install_data

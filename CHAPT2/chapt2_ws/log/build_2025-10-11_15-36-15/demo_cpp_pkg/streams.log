@@ -1,0 +1,9 @@
+[0.006s] Invoking command in '/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg -- -j32 -l32
+[0.016s] [31mCMake Error at CMakeLists.txt:1:
+[0.016s]   Parse error.  Expected a command name, got unquoted argument with text
+[0.016s]   "14cmake_minimum_required".
+[0.016s] 
+[0.016s] [0m
+[0.016s] -- Configuring incomplete, errors occurred!
+[0.017s] gmake: *** [Makefile:308：cmake_check_build_system] 错误 1
+[0.113s] Invoked command in '/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg -- -j32 -l32

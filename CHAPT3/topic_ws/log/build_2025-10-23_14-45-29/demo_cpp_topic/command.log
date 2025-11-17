@@ -1,0 +1,2 @@
+Invoking command in '/mnt/disk1/zz/ROS/CHAPT3/topic_ws/build/demo_cpp_topic': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/disk1/zz/ROS/CHAPT3/topic_ws/install/demo_python_topic:/opt/ros/humble /usr/bin/cmake --build /mnt/disk1/zz/ROS/CHAPT3/topic_ws/build/demo_cpp_topic -- -j32 -l32
+Invoked command in '/mnt/disk1/zz/ROS/CHAPT3/topic_ws/build/demo_cpp_topic' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/disk1/zz/ROS/CHAPT3/topic_ws/install/demo_python_topic:/opt/ros/humble /usr/bin/cmake --build /mnt/disk1/zz/ROS/CHAPT3/topic_ws/build/demo_cpp_topic -- -j32 -l32

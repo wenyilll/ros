@@ -1,0 +1,261 @@
+[0.005s] Invoking command in '/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/build/status_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/src/status_interfaces -DCMAKE_INSTALL_PREFIX=/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces
+[0.011s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.011s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.011s]   CMake.
+[0.011s] 
+[0.011s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.011s]   to tell CMake that the project requires at least <min> but has been updated
+[0.011s]   to work with policies introduced by <max> or earlier.
+[0.011s] 
+[0.011s] [0m
+[0.014s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.120s] -- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[0.132s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.133s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.136s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.140s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.146s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.151s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.380s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.753s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.898s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.899s] [33mCMake Warning (dev) at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:20 (find_package):
+[0.899s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[0.899s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[0.899s]   the cmake_policy command to set the policy and suppress this warning.
+[0.899s] 
+[0.899s] Call Stack (most recent call first):
+[0.899s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[0.899s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[0.899s]   CMakeLists.txt:13 (rosidl_generate_interfaces)
+[0.899s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.899s] [0m
+[0.910s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6")
+[0.911s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.911s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):
+[0.912s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[0.912s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[0.912s]   the cmake_policy command to set the policy and suppress this warning.
+[0.912s] 
+[0.912s] Call Stack (most recent call first):
+[0.912s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[0.912s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[0.912s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[0.912s]   CMakeLists.txt:13 (rosidl_generate_interfaces)
+[0.912s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.912s] [0m
+[0.925s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):
+[0.925s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[0.925s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[0.925s]   the cmake_policy command to set the policy and suppress this warning.
+[0.925s] 
+[0.925s] Call Stack (most recent call first):
+[0.925s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[0.925s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[0.925s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[0.925s]   CMakeLists.txt:13 (rosidl_generate_interfaces)
+[0.925s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.925s] [0m
+[0.929s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5")
+[0.930s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.930s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.930s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.940s] -- Found PythonExtra: .so
+[0.958s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.967s] -- Added test 'lint_cmake' to check CMake code style
+[0.968s] -- Added test 'xmllint' to check XML markup files
+[0.969s] -- Configuring done (1.0s)
+[0.983s] -- Generating done (0.0s)
+[0.986s] -- Build files have been written to: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/build/status_interfaces
+[0.990s] Invoked command in '/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/build/status_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/src/status_interfaces -DCMAKE_INSTALL_PREFIX=/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces
+[0.990s] Invoking command in '/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/build/status_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/build/status_interfaces -- -j32 -l32
+[1.005s] [  3%] [1m[34mGenerating C code for ROS interfaces[0m
+[1.008s] [  6%] [1m[34mGenerating C++ code for ROS interfaces[0m
+[1.010s] [  6%] [0mBuilt target ament_cmake_python_copy_status_interfaces[0m
+[1.115s] running egg_info
+[1.124s] creating status_interfaces.egg-info
+[1.124s] writing status_interfaces.egg-info/PKG-INFO
+[1.124s] writing dependency_links to status_interfaces.egg-info/dependency_links.txt
+[1.124s] writing top-level names to status_interfaces.egg-info/top_level.txt
+[1.177s] writing manifest file 'status_interfaces.egg-info/SOURCES.txt'
+[1.205s] reading manifest file 'status_interfaces.egg-info/SOURCES.txt'
+[1.205s] writing manifest file 'status_interfaces.egg-info/SOURCES.txt'
+[1.220s] [  6%] [0mBuilt target ament_cmake_python_build_status_interfaces_egg[0m
+[1.222s] [  6%] [0mBuilt target status_interfaces__cpp[0m
+[1.226s] [  9%] [1m[34mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.226s] [ 12%] [1m[34mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.226s] [ 16%] [1m[34mGenerating C++ introspection for ROS interfaces[0m
+[1.229s] [ 19%] [32mBuilding C object CMakeFiles/status_interfaces__rosidl_generator_c.dir/rosidl_generator_c/status_interfaces/msg/detail/system_status__functions.c.o[0m
+[1.254s] [ 22%] [1m[32mLinking C shared library libstatus_interfaces__rosidl_generator_c.so[0m
+[1.270s] [ 22%] [0mBuilt target status_interfaces__rosidl_generator_c[0m
+[1.274s] [ 25%] [1m[34mGenerating C type support for eProsima Fast-RTPS[0m
+[1.274s] [ 29%] [1m[34mGenerating C introspection for ROS interfaces[0m
+[1.274s] [ 32%] [1m[34mGenerating C type support dispatch for ROS interfaces[0m
+[1.435s] [ 35%] [32mBuilding CXX object CMakeFiles/status_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/status_interfaces/msg/system_status__type_support.cpp.o[0m
+[1.443s] [ 38%] [32mBuilding CXX object CMakeFiles/status_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/status_interfaces/msg/detail/system_status__type_support.cpp.o[0m
+[1.444s] [ 41%] [32mBuilding CXX object CMakeFiles/status_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/status_interfaces/msg/detail/dds_fastrtps/system_status__type_support.cpp.o[0m
+[1.481s] [ 45%] [32mBuilding CXX object CMakeFiles/status_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/status_interfaces/msg/system_status__type_support.cpp.o[0m
+[1.489s] [ 48%] [32mBuilding C object CMakeFiles/status_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/status_interfaces/msg/detail/system_status__type_support.c.o[0m
+[1.492s] [ 51%] [32mBuilding CXX object CMakeFiles/status_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/status_interfaces/msg/detail/system_status__type_support_c.cpp.o[0m
+[1.498s] [ 54%] [1m[32mLinking CXX shared library libstatus_interfaces__rosidl_typesupport_c.so[0m
+[1.505s] [ 58%] [1m[32mLinking C shared library libstatus_interfaces__rosidl_typesupport_introspection_c.so[0m
+[1.517s] [ 58%] [0mBuilt target status_interfaces__rosidl_typesupport_introspection_c[0m
+[1.519s] [ 58%] [0mBuilt target status_interfaces__rosidl_typesupport_c[0m
+[1.538s] [ 61%] [1m[32mLinking CXX shared library libstatus_interfaces__rosidl_typesupport_cpp.so[0m
+[1.554s] [ 61%] [0mBuilt target status_interfaces__rosidl_typesupport_cpp[0m
+[1.598s] [ 64%] [1m[32mLinking CXX shared library libstatus_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[1.598s] [ 67%] [1m[32mLinking CXX shared library libstatus_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[1.625s] [ 67%] [0mBuilt target status_interfaces__rosidl_typesupport_introspection_cpp[0m
+[1.629s] [ 67%] [0mBuilt target status_interfaces__rosidl_typesupport_fastrtps_cpp[0m
+[1.634s] [ 70%] [1m[32mLinking CXX shared library libstatus_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[1.663s] [ 70%] [0mBuilt target status_interfaces__rosidl_typesupport_fastrtps_c[0m
+[1.669s] [ 70%] [0mBuilt target status_interfaces[0m
+[1.675s] [ 74%] [1m[34mGenerating Python code for ROS interfaces[0m
+[1.958s] [ 74%] [0mBuilt target status_interfaces__py[0m
+[1.965s] [ 77%] [32mBuilding C object CMakeFiles/status_interfaces__rosidl_generator_py.dir/rosidl_generator_py/status_interfaces/msg/_system_status_s.c.o[0m
+[2.011s] [ 80%] [1m[32mLinking C shared library rosidl_generator_py/status_interfaces/libstatus_interfaces__rosidl_generator_py.so[0m
+[2.030s] [ 80%] [0mBuilt target status_interfaces__rosidl_generator_py[0m
+[2.036s] [ 83%] [32mBuilding C object CMakeFiles/status_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[2.037s] [ 87%] [32mBuilding C object CMakeFiles/status_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[2.037s] [ 90%] [32mBuilding C object CMakeFiles/status_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[2.075s] [ 93%] [1m[32mLinking C shared library rosidl_generator_py/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.075s] [ 96%] [1m[32mLinking C shared library rosidl_generator_py/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.076s] [100%] [1m[32mLinking C shared library rosidl_generator_py/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.092s] [100%] [0mBuilt target status_interfaces__rosidl_typesupport_fastrtps_c__pyext[0m
+[2.092s] [100%] [0mBuilt target status_interfaces__rosidl_typesupport_c__pyext[0m
+[2.092s] [100%] [0mBuilt target status_interfaces__rosidl_typesupport_introspection_c__pyext[0m
+[2.096s] Invoked command in '/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/build/status_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/build/status_interfaces -- -j32 -l32
+[2.099s] Invoking command in '/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/build/status_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/build/status_interfaces
+[2.102s] -- Install configuration: ""
+[2.102s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/rosidl_interfaces/status_interfaces
+[2.102s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[2.102s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[2.102s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.h
+[2.102s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[2.102s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.h
+[2.102s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.c
+[2.102s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.h
+[2.102s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.h
+[2.102s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_c__visibility_control.h
+[2.103s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/library_path.sh
+[2.103s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/library_path.dsv
+[2.103s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_c.so
+[2.103s] -- Set non-toolchain portion of runtime path of "/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_c.so" to ""
+[2.103s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[2.103s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[2.103s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.103s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[2.103s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_c.h
+[2.103s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_c.so
+[2.103s] -- Set non-toolchain portion of runtime path of "/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[2.103s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[2.103s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[2.103s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.hpp
+[2.103s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.104s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[2.104s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.hpp
+[2.104s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__traits.hpp
+[2.104s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__builder.hpp
+[2.104s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.hpp
+[2.104s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[2.104s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[2.104s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.104s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[2.104s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/dds_fastrtps
+[2.104s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_cpp.hpp
+[2.104s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[2.104s] -- Set non-toolchain portion of runtime path of "/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[2.104s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[2.104s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[2.104s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[2.104s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_c.h
+[2.104s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.c
+[2.105s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.105s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_c.so
+[2.105s] -- Set non-toolchain portion of runtime path of "/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[2.105s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_c.so
+[2.105s] -- Set non-toolchain portion of runtime path of "/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_c.so" to ""
+[2.105s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[2.105s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[2.105s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[2.105s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.cpp
+[2.105s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_cpp.hpp
+[2.105s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_cpp.so
+[2.105s] -- Set non-toolchain portion of runtime path of "/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[2.105s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_cpp.so
+[2.106s] -- Set non-toolchain portion of runtime path of "/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_cpp.so" to ""
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/pythonpath.sh
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/pythonpath.dsv
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status_s.c
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status.py
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/__init__.py
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_c.c
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/libstatus_interfaces__rosidl_generator_py.so
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[2.106s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/__init__.py
+[2.124s] Listing '/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces'...
+[2.124s] Compiling '/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/__init__.py'...
+[2.124s] Listing '/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg'...
+[2.124s] Compiling '/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/__init__.py'...
+[2.124s] Compiling '/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status.py'...
+[2.126s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.126s] -- Set non-toolchain portion of runtime path of "/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.126s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.126s] -- Set non-toolchain portion of runtime path of "/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.126s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.126s] -- Set non-toolchain portion of runtime path of "/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.126s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_py.so
+[2.126s] -- Set non-toolchain portion of runtime path of "/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_py.so" to ""
+[2.126s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/msg/SystemStatus.idl
+[2.126s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/msg/SystemStatus.msg
+[2.126s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/package_run_dependencies/status_interfaces
+[2.126s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/parent_prefix_path/status_interfaces
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.sh
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.dsv
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/path.sh
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/path.dsv
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.bash
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.sh
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.zsh
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.dsv
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/package.dsv
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/packages/status_interfaces
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport-noconfig.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cppExport.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake-extras.cmake
+[2.127s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.128s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.128s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[2.128s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[2.128s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.128s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.128s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig.cmake
+[2.128s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig-version.cmake
+[2.128s] -- Installing: /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/install/status_interfaces/share/status_interfaces/package.xml
+[2.129s] Invoked command in '/mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/build/status_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /mnt/disk1/zz/ROS/CHAPT3/topic_practice_ws/build/status_interfaces

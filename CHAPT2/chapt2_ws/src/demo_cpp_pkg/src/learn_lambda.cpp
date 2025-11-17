@@ -1,0 +1,16 @@
+#include<iostream>
+#include<algorithm>
+
+int main()
+{
+    auto add = [](int a, int b){return a+b;};
+    int sum = add(3,5);
+    auto print_sum = [sum]() -> void
+    {
+        std::cout<<"sum = "<<sum<<std::endl;
+    };
+
+    print_sum();
+    return 0;
+
+}

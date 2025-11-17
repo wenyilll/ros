@@ -1,0 +1,53 @@
+[ 14%] [0mBuilt target learn_auto_node[0m
+[ 28%] [0mBuilt target learn_lambda_node[0m
+[ 42%] [0mBuilt target learn_shared_ptr_node[0m
+[ 57%] [0mBuilt target learn_functional_node[0m
+[ 71%] [0mBuilt target person_node[0m
+[ 85%] [0mBuilt target cpp_node[0m
+[ 92%] [32mBuilding CXX object CMakeFiles/learn_thread_node.dir/src/learn_thread.cpp.o[0m
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:[m[K In member function ‘[01m[Kvoid Download::download(const string&, const string&, const std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>&)[m[K’:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:20:56:[m[K [01;31m[Kerror: [m[Kno match for call to ‘[01m[K(const std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>) (const string&, std::string&)[m[K’
+   20 |                 callback_word_count(path,response->body[01;31m[K)[m[K;
+      |                                                        [01;31m[K^[m[K
+In file included from [01m[K/usr/include/c++/10/functional:59[m[K,
+                 from [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:4[m[K:
+[01m[K/usr/include/c++/10/bits/std_function.h:617:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[K_Res std::function<_Res(_ArgTypes ...)>::operator()(_ArgTypes ...) const [with _Res = void; _ArgTypes = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, void (*)(const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&)}][m[K’
+  617 |     [01;36m[Kfunction<_Res(_ArgTypes...)>[m[K::
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/10/bits/std_function.h:618:25:[m[K [01;36m[Knote: [m[K  no known conversion for argument 2 from ‘[01m[Kstd::string[m[K’ {aka ‘[01m[Kstd::__cxx11::basic_string<char>[m[K’} to ‘[01m[Kvoid (*)(const std::__cxx11::basic_string<char>&)[m[K’
+  618 |     operator()([01;36m[K_ArgTypes... __args[m[K) const
+      |                [01;36m[K~~~~~~~~~^~~~~~~~~~[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:[m[K In function ‘[01m[Kint main()[m[K’:
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:40:58:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kmain()::<lambda(const string&, const string&)>[m[K’ to ‘[01m[Kconst std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>&[m[K’
+   40 |     d.start_download("http://0.0.0.0:8000","/novel1.txt",[01;31m[Kword_count[m[K);
+      |                                                          [01;31m[K^~~~~~~~~~[m[K
+      |                                                          [01;31m[K|[m[K
+      |                                                          [01;31m[Kmain()::<lambda(const string&, const string&)>[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:24:37:[m[K [01;36m[Knote: [m[K  initializing argument 3 of ‘[01m[Kvoid Download::start_download(const string&, const string&, const std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>&)[m[K’
+   23 |         void start_download(const std::string &host,const std::string &path,[01;36m[Kconst std::function<void(const std::string&,[m[K
+      |                                                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+   24 | [01;36m[K        void(const std::string&))> &callback_word_count[m[K)
+      |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:41:58:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kmain()::<lambda(const string&, const string&)>[m[K’ to ‘[01m[Kconst std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>&[m[K’
+   41 |     d.start_download("http://0.0.0.0:8000","/novel2.txt",[01;31m[Kword_count[m[K);
+      |                                                          [01;31m[K^~~~~~~~~~[m[K
+      |                                                          [01;31m[K|[m[K
+      |                                                          [01;31m[Kmain()::<lambda(const string&, const string&)>[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:24:37:[m[K [01;36m[Knote: [m[K  initializing argument 3 of ‘[01m[Kvoid Download::start_download(const string&, const string&, const std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>&)[m[K’
+   23 |         void start_download(const std::string &host,const std::string &path,[01;36m[Kconst std::function<void(const std::string&,[m[K
+      |                                                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+   24 | [01;36m[K        void(const std::string&))> &callback_word_count[m[K)
+      |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:42:58:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kmain()::<lambda(const string&, const string&)>[m[K’ to ‘[01m[Kconst std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>&[m[K’
+   42 |     d.start_download("http://0.0.0.0:8000","/novel3.txt",[01;31m[Kword_count[m[K);
+      |                                                          [01;31m[K^~~~~~~~~~[m[K
+      |                                                          [01;31m[K|[m[K
+      |                                                          [01;31m[Kmain()::<lambda(const string&, const string&)>[m[K
+[01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/learn_thread.cpp:24:37:[m[K [01;36m[Knote: [m[K  initializing argument 3 of ‘[01m[Kvoid Download::start_download(const string&, const string&, const std::function<void(const std::__cxx11::basic_string<char>&, void (*)(const std::__cxx11::basic_string<char>&))>&)[m[K’
+   23 |         void start_download(const std::string &host,const std::string &path,[01;36m[Kconst std::function<void(const std::string&,[m[K
+      |                                                                             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+   24 | [01;36m[K        void(const std::string&))> &callback_word_count[m[K)
+      |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/learn_thread_node.dir/build.make:79：CMakeFiles/learn_thread_node.dir/src/learn_thread.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:363：CMakeFiles/learn_thread_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

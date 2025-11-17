@@ -1,0 +1,32 @@
+[0.007s] Invoking command in '/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_python_pkg2:/opt/ros/humble /usr/bin/cmake --build /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg -- -j32 -l32
+[0.025s] [ 20%] [0mBuilt target learn_shared_ptr_node[0m
+[0.025s] [ 40%] [0mBuilt target learn_auto_node[0m
+[0.026s] [ 50%] [32mBuilding CXX object CMakeFiles/learn_lambda_node.dir/src/learn_lambda.cpp.o[0m
+[0.027s] [ 70%] [0mBuilt target cpp_node[0m
+[0.027s] [ 90%] [0mBuilt target person_node[0m
+[0.126s] [100%] [1m[32mLinking CXX executable learn_lambda_node[0m
+[0.159s] [100%] [0mBuilt target learn_lambda_node[0m
+[0.162s] Invoked command in '/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_python_pkg2:/opt/ros/humble /usr/bin/cmake --build /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg -- -j32 -l32
+[0.166s] Invoking command in '/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_python_pkg2:/opt/ros/humble /usr/bin/cmake --install /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg
+[0.168s] -- Install configuration: ""
+[0.168s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/cpp_node
+[0.168s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/person_node
+[0.168s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/learn_auto_node
+[0.169s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/learn_shared_ptr_node
+[0.169s] -- Installing: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/learn_lambda_node
+[0.169s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/ament_index/resource_index/package_run_dependencies/demo_cpp_pkg
+[0.169s] -- Installing: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/ament_index/resource_index/parent_prefix_path/demo_cpp_pkg
+[0.169s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/ament_prefix_path.sh
+[0.169s] -- Installing: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/ament_prefix_path.dsv
+[0.169s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/path.sh
+[0.169s] -- Installing: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/path.dsv
+[0.169s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.bash
+[0.169s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.sh
+[0.169s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.zsh
+[0.169s] -- Installing: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.dsv
+[0.169s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/package.dsv
+[0.169s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/ament_index/resource_index/packages/demo_cpp_pkg
+[0.169s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/cmake/demo_cpp_pkgConfig.cmake
+[0.169s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/cmake/demo_cpp_pkgConfig-version.cmake
+[0.169s] -- Up-to-date: /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/package.xml
+[0.170s] Invoked command in '/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/install/demo_python_pkg2:/opt/ros/humble /usr/bin/cmake --install /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg

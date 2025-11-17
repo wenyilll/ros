@@ -1,0 +1,18 @@
+[0.006s] Invoking command in '/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg -- -j32 -l32
+[0.026s] [ 50%] [0mBuilt target cpp_node[0m
+[0.029s] [ 75%] [32mBuilding CXX object CMakeFiles/person_node.dir/src/person_node.cpp.o[0m
+[0.998s] [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:15:6:[m[K [01;31m[Kerror: [m[K‘[01m[K；[m[K’ does not name a type
+[0.998s]    15 |     }[01;31m[K；[m[K
+[0.998s]       |      [01;31m[K^~[m[K
+[0.998s] [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:20:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[0.998s]    20 |     }[01;35m[K;[m[K
+[0.998s]       |      [01;35m[K^[m[K
+[0.998s]       |      [31m[K-[m[K
+[0.999s] [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[0.999s] [01m[K/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/src/demo_cpp_pkg/src/person_node.cpp:27:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = class PersonNode[m[K’ {aka ‘[01m[Kclass PersonNode[m[K’} has no member named ‘[01m[Keat[m[K’
+[0.999s]    27 |     person_node->[01;31m[Keat[m[K("apple");
+[0.999s]       |                  [01;31m[K^~~[m[K
+[1.197s] gmake[2]: *** [CMakeFiles/person_node.dir/build.make:79：CMakeFiles/person_node.dir/src/person_node.cpp.o] 错误 1
+[1.198s] gmake[1]: *** [CMakeFiles/Makefile2:188：CMakeFiles/person_node.dir/all] 错误 2
+[1.198s] gmake: *** [Makefile:146：all] 错误 2
+[1.199s] Invoked command in '/mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /mnt/disk1/zz/ROS/CHAPT2/chapt2_ws/build/demo_cpp_pkg -- -j32 -l32

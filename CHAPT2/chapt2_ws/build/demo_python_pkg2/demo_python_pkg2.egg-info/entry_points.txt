@@ -1,0 +1,5 @@
+[console_scripts]
+learn_thread = demo_python_pkg2.learn_thread:main
+person_node = demo_python_pkg2.person_node:main
+python_node = demo_python_pkg2.python_node:main
+writer_node = demo_python_pkg2.writer_node:main
